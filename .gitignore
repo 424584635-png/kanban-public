@@ -1,0 +1,10 @@
+# 数据只走 data 分支，绝不进主分支
+data/
+dashboard-data.json
+dist/
+run/
+tmp/
+*.log
+__pycache__/
+*.pyc
+node_modules/
