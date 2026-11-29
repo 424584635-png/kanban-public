@@ -2,7 +2,7 @@ name: Deploy Kanban to Pages
 
 on:
   push:
-    branches: [main, master]
+    branches: [main]
   workflow_dispatch:
   repository_dispatch:
     types: [deploy]
