@@ -1,0 +1,66 @@
+name: Deploy Kanban to Pages
+
+on:
+  push:
+    branches: [main, master]
+  workflow_dispatch:
+  repository_dispatch:
+    types: [deploy]
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout source
+        uses: actions/checkout@v4
+
+      - name: Checkout data branch
+        uses: actions/checkout@v4
+        continue-on-error: true
+        with:
+          ref: data
+          path: _data
+
+      - name: Build site
+        run: |
+          set -e
+          mkdir -p dist/css dist/js dist/data
+          sed -E 's/(href|src)="([^"?]+)\?v=[^"]*"/\1="\2"/g' kanban.html > dist/index.html
+          cp css/base.css dist/css/
+          cp js/charts.js js/render.js js/app.js dist/js/
+          if [ -s _data/dashboard-data.json ]; then
+            cp _data/dashboard-data.json dist/data/dashboard-data.json
+            echo "OK: 使用真实数据 ($(stat -c%s _data/dashboard-data.json) bytes)"
+          else
+            echo "::warning::data 分支没有数据，使用占位"
+            echo '{"\$schema":"smq-kanban/dashboard-data@1.1","meta":{"title":"排班产能看板","subtitle":"数据加载中"},"config":{"lines":[],"slots":[],"dates":{}},"days":[],"kpi":{},"pool":[],"efficiencyCheck":[],"shareGap":[],"shareCheck":[],"nightFallback":[],"params":[],"texts":{"descs":[]}}' > dist/data/dashboard-data.json
+          fi
+          cp dist/index.html dist/404.html
+          printf '/*\n  Cache-Control: no-cache\n' > dist/CORS
+          touch dist/.nojekyll
+          du -sh dist
+
+      - name: Upload artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
