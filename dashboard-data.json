@@ -6,13 +6,13 @@
   "tags": [
    "真实数据 · 60天滚动（2026-10-27 ~ 2026-12-25）",
    "基准池 60 天（CSV 14 天 + 旧池补位 46 天）",
-   "预测窗口 2026-12-28 ~ 2027-01-03（今天 + 未来 6 天）",
+   "预测窗口 2026-12-29 ~ 2027-01-04（今天 + 未来 6 天）",
    "专送仅统计 逸海-思茅站；其余四线全量",
    "单量口径（11-19 定版）：普众按历史活跃人数反推人效15.93，专送≥57%，余额5:20:8分摊",
    "偏差修正系数 1.0683",
    "基准池推单合计 1,538,813 单"
   ],
-  "stamp": "真实数据版 · 60天滚动\n数据截止 2026-12-25（滞后 2 天）\n生成 2026-12-28",
+  "stamp": "真实数据版 · 60天滚动\n数据截止 2026-12-25（滞后 3 天）\n生成 2026-12-29",
   "version": "real-roll-1.0",
   "frozenAt": "2026-12-25",
   "generatedAt": "2026-10-30T02:26:18.821Z",
@@ -20,7 +20,7 @@
   "station": "逸海-思茅站",
   "source": "运单宽表 ds32141 · 五线口径",
   "author": "侯恩星",
-  "footer": "真实数据版（60天滚动窗口 2026-10-27 ~ 2026-12-25）｜数据源 运单宽表 CSV 14 天（专送仅 逸海-思茅站，其余四线全量）＋旧看板池补位 46 天｜偏差修正系数 1.0683（复盘期实际/预估）｜预测 2026-12-28 ~ 2027-01-03｜人效口径 单/人/时段，由 CSV 时段推单 ÷ 时段去重骑手数实测；普众全天人效与推单占比均取近7天实测",
+  "footer": "真实数据版（60天滚动窗口 2026-10-27 ~ 2026-12-25）｜数据源 运单宽表 CSV 14 天（专送仅 逸海-思茅站，其余四线全量）＋旧看板池补位 46 天｜偏差修正系数 1.0683（复盘期实际/预估）｜预测 2026-12-29 ~ 2027-01-04｜人效口径 单/人/时段，由 CSV 时段推单 ÷ 时段去重骑手数实测；普众全天人效与推单占比均取近7天实测",
   "headTitle": "骑手排班产能规划看板 · 思茅区",
   "knownIssues": [
    "滚动窗口 60 天中，46 天（2026-10-27 ~ 2026-12-11）无运单宽表 CSV，以旧看板池补位：这些天有日总单量与五线单量，但缺少「五线×时段」明细，仅参与总量预测，不参与人效/时段占比计算。",
@@ -107,8 +107,8 @@
     "夜宵3"
    ],
    "rule": "h = max(calc, ceil(hist))",
-   "triggered": 12,
-   "upliftTotal": 269
+   "triggered": 9,
+   "upliftTotal": 229
   },
   "corr": {
    "value": 1.0683,
@@ -157,16 +157,17 @@
   "pzRule": "普通众包当天完单>1 计为活跃骑手",
   "dates": {
    "t0": "2026-12-25",
-   "rd": "2026-12-28",
-   "nx": "2026-12-29",
-   "today": "2026-12-28",
+   "rd": "2026-12-29",
+   "nx": "2026-12-30",
+   "today": "2026-12-29",
    "dataTo": "2026-12-25",
    "poolStart": "2026-10-27",
    "poolEnd": "2026-12-25",
-   "dataLag": 2,
+   "dataLag": 3,
    "gapDays": [
     "2026-12-26",
-    "2026-12-27"
+    "2026-12-27",
+    "2026-12-28"
    ]
   },
   "window": {
@@ -177,18 +178,18 @@
   }
  },
  "kpi": {
-  "avg_head": 891,
-  "avg_rose": 891,
-  "tot7": 192010,
+  "avg_head": 883,
+  "avg_rose": 883,
+  "tot7": 191558,
   "max_head": 1047,
-  "min_head": 778,
+  "min_head": 722,
   "peak_day": "01/03",
   "peak_head": 1047,
-  "valley_day": "12/28",
-  "valley_head": 778,
+  "valley_day": "01/04",
+  "valley_head": 722,
   "peak_slot": "晚高峰",
-  "nfl": 7,
-  "nfb": 12,
+  "nfl": 4,
+  "nfb": 9,
   "cells": 385,
   "fine": 385,
   "cover": 100,
@@ -196,7 +197,7 @@
   "warn": 0,
   "min_days": 3,
   "hpool": 60,
-  "pz_act_avg": 146,
+  "pz_act_avg": 135,
   "dty": {
    "工作日": 44,
    "周末": 16,
@@ -214,19 +215,19 @@
    "长假": 0
   },
   "slot_avg": {
-   "早餐1": 81,
-   "早餐2": 310,
-   "午高峰": 675,
-   "下午茶1": 524,
-   "下午茶2": 570,
-   "晚高峰": 715,
-   "夜宵1": 481,
-   "夜宵2": 297,
-   "夜宵3": 150,
-   "夜宵4": 63,
-   "夜宵5": 46
+   "早餐1": 80,
+   "早餐2": 304,
+   "午高峰": 663,
+   "下午茶1": 516,
+   "下午茶2": 562,
+   "晚高峰": 701,
+   "夜宵1": 468,
+   "夜宵2": 285,
+   "夜宵3": 141,
+   "夜宵4": 59,
+   "夜宵5": 44
   },
-  "peak_slot_avg": 715,
+  "peak_slot_avg": 701,
   "peak_slot_max": 775,
   "bt_n": 7,
   "bt_mape": 4.1,
@@ -241,8 +242,8 @@
   "bt_raw7": 183900,
   "tpl7": 188607,
   "samp_rows": 0,
-  "today": "2026-12-28",
-  "tplus1": "2026-12-29",
+  "today": "2026-12-29",
+  "tplus1": "2026-12-30",
   "t1_next": "2026-12-25",
   "bt_full_mape": 4.1,
   "bt_full_ratio": 1.0683,
@@ -8819,1000 +8820,6 @@
    "wxText": "无雨"
   },
   {
-   "date": "2026-12-28",
-   "mmdd": "12/28",
-   "wd": "周一",
-   "type": "工作日",
-   "bucket": "上班",
-   "L": 0,
-   "pos": 0,
-   "tail": 0,
-   "wx": "无雨",
-   "kind": "future",
-   "base": {
-    "text": "12/21(34%) + 11/02(33%) + 11/16(33%)",
-    "dates": [
-     "2026-12-21",
-     "2026-11-02",
-     "2026-11-16"
-    ],
-    "weights": [
-     0.3372,
-     0.3314,
-     0.3314
-    ],
-    "wmax": 0.3372
-   },
-   "push": 24935,
-   "rawPush": 23341,
-   "corr": 1.0683,
-   "lines": {
-    "普通众包": {
-     "push": 1195,
-     "full": 75,
-     "ratio": 0.04792460397032284,
-     "plan": 15.93,
-     "eff": 15.93,
-     "act": null,
-     "rider": null,
-     "src": "历史相似天活跃骑手加权"
-    },
-    "专送": {
-     "push": 14213,
-     "ratio": 0.5700020052135553,
-     "full": 445,
-     "plan": 32,
-     "eff": 31.94,
-     "act": null,
-     "rider": null
-    },
-    "优选": {
-     "push": 1443,
-     "ratio": 0.057870463204331264,
-     "full": 49,
-     "plan": 30,
-     "eff": 29.45,
-     "act": null,
-     "rider": null
-    },
-    "蜂跑": {
-     "push": 5774,
-     "ratio": 0.2315620613595348,
-     "full": 116,
-     "plan": 50,
-     "eff": 49.78,
-     "act": null,
-     "rider": null
-    },
-    "优远": {
-     "push": 2310,
-     "ratio": 0.09264086625225587,
-     "full": 93,
-     "plan": 25,
-     "eff": 24.84,
-     "act": null,
-     "rider": null
-    }
-   },
-   "headcount": 778,
-   "slots": [
-    {
-     "slot": "早餐1",
-     "slotPush": 298,
-     "head": 78,
-     "actQ": null,
-     "actHead": null,
-     "lines": {
-      "专送": {
-       "s": "早餐1",
-       "q": 255,
-       "sh": 1.8,
-       "e": 4.89,
-       "grain": "日型+天气",
-       "days": 5,
-       "h": 53,
-       "calc": 53,
-       "fallback": false,
-       "hist": null,
-       "allDay": 445,
-       "conflict": 0
-      },
-      "优选": {
-       "s": "早餐1",
-       "q": 16,
-       "sh": 1.14,
-       "e": 3.05,
-       "grain": "日型+天气",
-       "days": 5,
-       "h": 6,
-       "calc": 6,
-       "fallback": false,
-       "hist": null,
-       "allDay": 49,
-       "conflict": 0
-      },
-      "蜂跑": {
-       "s": "早餐1",
-       "q": 5,
-       "sh": 0.09,
-       "e": 1.38,
-       "grain": "日型+天气",
-       "days": 5,
-       "h": 4,
-       "calc": 4,
-       "fallback": false,
-       "hist": null,
-       "allDay": 116,
-       "conflict": 0
-      },
-      "优远": {
-       "s": "早餐1",
-       "q": 2,
-       "sh": 0.1,
-       "e": 1.0,
-       "grain": "日型+天气",
-       "days": 5,
-       "h": 2,
-       "calc": 2,
-       "fallback": false,
-       "hist": null,
-       "allDay": 93,
-       "conflict": 0
-      },
-      "普通众包": {
-       "s": "早餐1",
-       "q": 20,
-       "sh": 1.69,
-       "e": 4.44,
-       "grain": "日型+天气",
-       "days": 5,
-       "h": 13,
-       "calc": 13,
-       "fallback": false,
-       "hist": null,
-       "allDay": 75,
-       "conflict": 0,
-       "src": "相似日时段活跃骑手加权"
-      }
-     },
-     "lineAct": null
-    },
-    {
-     "slot": "早餐2",
-     "slotPush": 1664,
-     "head": 291,
-     "actQ": null,
-     "actHead": null,
-     "lines": {
-      "专送": {
-       "s": "早餐2",
-       "q": 952,
-       "sh": 6.7,
-       "e": 6.13,
-       "grain": "日型+天气",
-       "days": 5,
-       "h": 156,
-       "calc": 156,
-       "fallback": false,
-       "hist": null,
-       "allDay": 445,
-       "conflict": 0
-      },
-      "优选": {
-       "s": "早餐2",
-       "q": 47,
-       "sh": 3.28,
-       "e": 4.09,
-       "grain": "日型+天气",
-       "days": 5,
-       "h": 12,
-       "calc": 12,
-       "fallback": false,
-       "hist": null,
-       "allDay": 49,
-       "conflict": 0
-      },
-      "蜂跑": {
-       "s": "早餐2",
-       "q": 511,
-       "sh": 8.85,
-       "e": 9.85,
-       "grain": "日型+天气",
-       "days": 5,
-       "h": 52,
-       "calc": 52,
-       "fallback": false,
-       "hist": null,
-       "allDay": 116,
-       "conflict": 0
-      },
-      "优远": {
-       "s": "早餐2",
-       "q": 90,
-       "sh": 3.91,
-       "e": 3.51,
-       "grain": "日型+天气",
-       "days": 5,
-       "h": 26,
-       "calc": 26,
-       "fallback": false,
-       "hist": null,
-       "allDay": 93,
-       "conflict": 0
-      },
-      "普通众包": {
-       "s": "早餐2",
-       "q": 64,
-       "sh": 5.36,
-       "e": 3.9,
-       "grain": "日型+天气",
-       "days": 5,
-       "h": 45,
-       "calc": 45,
-       "fallback": false,
-       "hist": null,
-       "allDay": 75,
-       "conflict": 0,
-       "src": "相似日时段活跃骑手加权"
-      }
-     },
-     "lineAct": null
-    },
-    {
-     "slot": "午高峰",
-     "slotPush": 6550,
-     "head": 653,
-     "actQ": null,
-     "actHead": null,
-     "lines": {
-      "专送": {
-       "s": "午高峰",
-       "q": 3331,
-       "sh": 23.44,
-       "e": 10.37,
-       "grain": "日型+天气",
-       "days": 5,
-       "h": 322,
-       "calc": 322,
-       "fallback": false,
-       "hist": null,
-       "allDay": 445,
-       "conflict": 0
-      },
-      "优选": {
-       "s": "午高峰",
-       "q": 375,
-       "sh": 25.96,
-       "e": 9.89,
-       "grain": "日型+天气",
-       "days": 5,
-       "h": 38,
-       "calc": 38,
-       "fallback": false,
-       "hist": null,
-       "allDay": 49,
-       "conflict": 0
-      },
-      "蜂跑": {
-       "s": "午高峰",
-       "q": 1832,
-       "sh": 31.73,
-       "e": 17.9,
-       "grain": "日型+天气",
-       "days": 5,
-       "h": 103,
-       "calc": 103,
-       "fallback": false,
-       "hist": null,
-       "allDay": 116,
-       "conflict": 0
-      },
-      "优远": {
-       "s": "午高峰",
-       "q": 787,
-       "sh": 34.09,
-       "e": 8.97,
-       "grain": "日型+天气",
-       "days": 5,
-       "h": 88,
-       "calc": 88,
-       "fallback": false,
-       "hist": null,
-       "allDay": 93,
-       "conflict": 0
-      },
-      "普通众包": {
-       "s": "午高峰",
-       "q": 225,
-       "sh": 18.85,
-       "e": 6.32,
-       "grain": "日型+天气",
-       "days": 5,
-       "h": 102,
-       "calc": 102,
-       "fallback": false,
-       "hist": null,
-       "allDay": 75,
-       "conflict": 0,
-       "src": "相似日时段活跃骑手加权"
-      }
-     },
-     "lineAct": null
-    },
-    {
-     "slot": "下午茶1",
-     "slotPush": 2638,
-     "head": 507,
-     "actQ": null,
-     "actHead": null,
-     "lines": {
-      "专送": {
-       "s": "下午茶1",
-       "q": 1335,
-       "sh": 9.39,
-       "e": 5.46,
-       "grain": "日型+天气",
-       "days": 5,
-       "h": 245,
-       "calc": 245,
-       "fallback": false,
-       "hist": null,
-       "allDay": 445,
-       "conflict": 0
-      },
-      "优选": {
-       "s": "下午茶1",
-       "q": 168,
-       "sh": 11.62,
-       "e": 5.39,
-       "grain": "日型+天气",
-       "days": 5,
-       "h": 32,
-       "calc": 32,
-       "fallback": false,
-       "hist": null,
-       "allDay": 49,
-       "conflict": 0
-      },
-      "蜂跑": {
-       "s": "下午茶1",
-       "q": 741,
-       "sh": 12.83,
-       "e": 9.05,
-       "grain": "日型+天气",
-       "days": 5,
-       "h": 82,
-       "calc": 82,
-       "fallback": false,
-       "hist": null,
-       "allDay": 116,
-       "conflict": 0
-      },
-      "优远": {
-       "s": "下午茶1",
-       "q": 305,
-       "sh": 13.2,
-       "e": 4.11,
-       "grain": "日型+天气",
-       "days": 5,
-       "h": 75,
-       "calc": 75,
-       "fallback": false,
-       "hist": null,
-       "allDay": 93,
-       "conflict": 0
-      },
-      "普通众包": {
-       "s": "下午茶1",
-       "q": 89,
-       "sh": 7.45,
-       "e": 3.55,
-       "grain": "日型+天气",
-       "days": 5,
-       "h": 73,
-       "calc": 73,
-       "fallback": false,
-       "hist": null,
-       "allDay": 75,
-       "conflict": 0,
-       "src": "相似日时段活跃骑手加权"
-      }
-     },
-     "lineAct": null
-    },
-    {
-     "slot": "下午茶2",
-     "slotPush": 3004,
-     "head": 544,
-     "actQ": null,
-     "actHead": null,
-     "lines": {
-      "专送": {
-       "s": "下午茶2",
-       "q": 1551,
-       "sh": 10.91,
-       "e": 5.55,
-       "grain": "日型+天气",
-       "days": 5,
-       "h": 280,
-       "calc": 280,
-       "fallback": false,
-       "hist": null,
-       "allDay": 445,
-       "conflict": 0
-      },
-      "优选": {
-       "s": "下午茶2",
-       "q": 148,
-       "sh": 10.23,
-       "e": 5.34,
-       "grain": "日型+天气",
-       "days": 5,
-       "h": 28,
-       "calc": 28,
-       "fallback": false,
-       "hist": null,
-       "allDay": 49,
-       "conflict": 0
-      },
-      "蜂跑": {
-       "s": "下午茶2",
-       "q": 868,
-       "sh": 15.03,
-       "e": 9.25,
-       "grain": "日型+天气",
-       "days": 5,
-       "h": 94,
-       "calc": 94,
-       "fallback": false,
-       "hist": null,
-       "allDay": 116,
-       "conflict": 0
-      },
-      "优远": {
-       "s": "下午茶2",
-       "q": 331,
-       "sh": 14.32,
-       "e": 4.94,
-       "grain": "日型+天气",
-       "days": 5,
-       "h": 68,
-       "calc": 68,
-       "fallback": false,
-       "hist": null,
-       "allDay": 93,
-       "conflict": 0
-      },
-      "普通众包": {
-       "s": "下午茶2",
-       "q": 106,
-       "sh": 8.85,
-       "e": 3.65,
-       "grain": "日型+天气",
-       "days": 5,
-       "h": 74,
-       "calc": 74,
-       "fallback": false,
-       "hist": null,
-       "allDay": 75,
-       "conflict": 0,
-       "src": "相似日时段活跃骑手加权"
-      }
-     },
-     "lineAct": null
-    },
-    {
-     "slot": "晚高峰",
-     "slotPush": 5626,
-     "head": 689,
-     "actQ": null,
-     "actHead": null,
-     "lines": {
-      "专送": {
-       "s": "晚高峰",
-       "q": 3161,
-       "sh": 22.24,
-       "e": 9.07,
-       "grain": "日型+天气",
-       "days": 5,
-       "h": 349,
-       "calc": 349,
-       "fallback": false,
-       "hist": null,
-       "allDay": 445,
-       "conflict": 0
-      },
-      "优选": {
-       "s": "晚高峰",
-       "q": 312,
-       "sh": 21.59,
-       "e": 7.83,
-       "grain": "日型+天气",
-       "days": 5,
-       "h": 40,
-       "calc": 40,
-       "fallback": false,
-       "hist": null,
-       "allDay": 49,
-       "conflict": 0
-      },
-      "蜂跑": {
-       "s": "晚高峰",
-       "q": 1326,
-       "sh": 22.97,
-       "e": 13.51,
-       "grain": "日型+天气",
-       "days": 5,
-       "h": 99,
-       "calc": 99,
-       "fallback": false,
-       "hist": null,
-       "allDay": 116,
-       "conflict": 0
-      },
-      "优远": {
-       "s": "晚高峰",
-       "q": 596,
-       "sh": 25.78,
-       "e": 6.9,
-       "grain": "日型+天气",
-       "days": 5,
-       "h": 87,
-       "calc": 87,
-       "fallback": false,
-       "hist": null,
-       "allDay": 93,
-       "conflict": 0
-      },
-      "普通众包": {
-       "s": "晚高峰",
-       "q": 231,
-       "sh": 19.35,
-       "e": 5.45,
-       "grain": "日型+天气",
-       "days": 5,
-       "h": 114,
-       "calc": 114,
-       "fallback": false,
-       "hist": null,
-       "allDay": 75,
-       "conflict": 0,
-       "src": "相似日时段活跃骑手加权"
-      }
-     },
-     "lineAct": null
-    },
-    {
-     "slot": "夜宵1",
-     "slotPush": 2628,
-     "head": 464,
-     "actQ": null,
-     "actHead": null,
-     "lines": {
-      "专送": {
-       "s": "夜宵1",
-       "q": 1709,
-       "sh": 12.03,
-       "e": 7.12,
-       "grain": "日型+天气",
-       "days": 5,
-       "h": 247,
-       "calc": 241,
-       "fallback": true,
-       "hist": 247,
-       "allDay": 445,
-       "conflict": 0
-      },
-      "优选": {
-       "s": "夜宵1",
-       "q": 160,
-       "sh": 11.07,
-       "e": 6.02,
-       "grain": "日型+天气",
-       "days": 5,
-       "h": 27,
-       "calc": 27,
-       "fallback": false,
-       "hist": null,
-       "allDay": 49,
-       "conflict": 0
-      },
-      "蜂跑": {
-       "s": "夜宵1",
-       "q": 400,
-       "sh": 6.93,
-       "e": 7.83,
-       "grain": "日型+天气",
-       "days": 5,
-       "h": 52,
-       "calc": 52,
-       "fallback": false,
-       "hist": null,
-       "allDay": 116,
-       "conflict": 0
-      },
-      "优远": {
-       "s": "夜宵1",
-       "q": 167,
-       "sh": 7.24,
-       "e": 3.84,
-       "grain": "日型+天气",
-       "days": 5,
-       "h": 44,
-       "calc": 44,
-       "fallback": false,
-       "hist": null,
-       "allDay": 93,
-       "conflict": 0
-      },
-      "普通众包": {
-       "s": "夜宵1",
-       "q": 192,
-       "sh": 16.1,
-       "e": 5.74,
-       "grain": "日型+天气",
-       "days": 5,
-       "h": 94,
-       "calc": 94,
-       "fallback": false,
-       "hist": null,
-       "allDay": 75,
-       "conflict": 0,
-       "src": "相似日时段活跃骑手加权"
-      }
-     },
-     "lineAct": null
-    },
-    {
-     "slot": "夜宵2",
-     "slotPush": 1523,
-     "head": 282,
-     "actQ": null,
-     "actHead": null,
-     "lines": {
-      "专送": {
-       "s": "夜宵2",
-       "q": 1209,
-       "sh": 8.5,
-       "e": 7.2,
-       "grain": "日型+天气",
-       "days": 5,
-       "h": 187,
-       "calc": 168,
-       "fallback": true,
-       "hist": 187,
-       "allDay": 445,
-       "conflict": 0
-      },
-      "优选": {
-       "s": "夜宵2",
-       "q": 71,
-       "sh": 4.94,
-       "e": 5.83,
-       "grain": "日型+天气",
-       "days": 5,
-       "h": 13,
-       "calc": 13,
-       "fallback": false,
-       "hist": null,
-       "allDay": 49,
-       "conflict": 0
-      },
-      "蜂跑": {
-       "s": "夜宵2",
-       "q": 73,
-       "sh": 1.27,
-       "e": 7.37,
-       "grain": "日型+天气",
-       "days": 5,
-       "h": 10,
-       "calc": 10,
-       "fallback": false,
-       "hist": null,
-       "allDay": 116,
-       "conflict": 0
-      },
-      "优远": {
-       "s": "夜宵2",
-       "q": 17,
-       "sh": 0.75,
-       "e": 2.73,
-       "grain": "日型+天气",
-       "days": 5,
-       "h": 7,
-       "calc": 7,
-       "fallback": false,
-       "hist": null,
-       "allDay": 93,
-       "conflict": 0
-      },
-      "普通众包": {
-       "s": "夜宵2",
-       "q": 153,
-       "sh": 12.81,
-       "e": 6.14,
-       "grain": "日型+天气",
-       "days": 5,
-       "h": 65,
-       "calc": 65,
-       "fallback": false,
-       "hist": null,
-       "allDay": 75,
-       "conflict": 0,
-       "src": "相似日时段活跃骑手加权"
-      }
-     },
-     "lineAct": null
-    },
-    {
-     "slot": "夜宵3",
-     "slotPush": 576,
-     "head": 155,
-     "actQ": null,
-     "actHead": null,
-     "lines": {
-      "专送": {
-       "s": "夜宵3",
-       "q": 417,
-       "sh": 2.94,
-       "e": 5.32,
-       "grain": "日型+天气",
-       "days": 5,
-       "h": 94,
-       "calc": 79,
-       "fallback": true,
-       "hist": 94,
-       "allDay": 445,
-       "conflict": 0
-      },
-      "优选": {
-       "s": "夜宵3",
-       "q": 64,
-       "sh": 4.45,
-       "e": 7.14,
-       "grain": "日型+天气",
-       "days": 5,
-       "h": 9,
-       "calc": 9,
-       "fallback": false,
-       "hist": null,
-       "allDay": 49,
-       "conflict": 0
-      },
-      "蜂跑": {
-       "s": "夜宵3",
-       "q": 13,
-       "sh": 0.22,
-       "e": 8.4,
-       "grain": "日型+天气",
-       "days": 5,
-       "h": 2,
-       "calc": 2,
-       "fallback": false,
-       "hist": null,
-       "allDay": 116,
-       "conflict": 0
-      },
-      "优远": {
-       "s": "夜宵3",
-       "q": 13,
-       "sh": 0.58,
-       "e": 5.0,
-       "grain": "日型+天气",
-       "days": 5,
-       "h": 3,
-       "calc": 3,
-       "fallback": false,
-       "hist": null,
-       "allDay": 93,
-       "conflict": 0
-      },
-      "普通众包": {
-       "s": "夜宵3",
-       "q": 69,
-       "sh": 5.8,
-       "e": 4.97,
-       "grain": "日型+天气",
-       "days": 5,
-       "h": 47,
-       "calc": 47,
-       "fallback": false,
-       "hist": null,
-       "allDay": 75,
-       "conflict": 0,
-       "src": "相似日时段活跃骑手加权"
-      }
-     },
-     "lineAct": null
-    },
-    {
-     "slot": "夜宵4",
-     "slotPush": 269,
-     "head": 61,
-     "actQ": null,
-     "actHead": null,
-     "lines": {
-      "专送": {
-       "s": "夜宵4",
-       "q": 178,
-       "sh": 1.25,
-       "e": 7.29,
-       "grain": "日型+天气",
-       "days": 5,
-       "h": 25,
-       "calc": 25,
-       "fallback": false,
-       "hist": null,
-       "allDay": 445,
-       "conflict": 0
-      },
-      "优选": {
-       "s": "夜宵4",
-       "q": 51,
-       "sh": 3.56,
-       "e": 5.63,
-       "grain": "日型+天气",
-       "days": 5,
-       "h": 10,
-       "calc": 10,
-       "fallback": false,
-       "hist": null,
-       "allDay": 49,
-       "conflict": 0
-      },
-      "蜂跑": {
-       "s": "夜宵4",
-       "q": 5,
-       "sh": 0.08,
-       "e": 14.0,
-       "grain": "日型+天气",
-       "days": 5,
-       "h": 1,
-       "calc": 1,
-       "fallback": false,
-       "hist": null,
-       "allDay": 116,
-       "conflict": 0
-      },
-      "优远": {
-       "s": "夜宵4",
-       "q": 1,
-       "sh": 0.03,
-       "e": 1.0,
-       "grain": "日型+天气",
-       "days": 5,
-       "h": 1,
-       "calc": 1,
-       "fallback": false,
-       "hist": null,
-       "allDay": 93,
-       "conflict": 0
-      },
-      "普通众包": {
-       "s": "夜宵4",
-       "q": 34,
-       "sh": 2.81,
-       "e": 4.27,
-       "grain": "日型+天气",
-       "days": 5,
-       "h": 24,
-       "calc": 24,
-       "fallback": false,
-       "hist": null,
-       "allDay": 75,
-       "conflict": 0,
-       "src": "相似日时段活跃骑手加权"
-      }
-     },
-     "lineAct": null
-    },
-    {
-     "slot": "夜宵5",
-     "slotPush": 158,
-     "head": 47,
-     "actQ": null,
-     "actHead": null,
-     "lines": {
-      "专送": {
-       "s": "夜宵5",
-       "q": 115,
-       "sh": 0.81,
-       "e": 4.79,
-       "grain": "日型+天气",
-       "days": 5,
-       "h": 25,
-       "calc": 25,
-       "fallback": false,
-       "hist": null,
-       "allDay": 445,
-       "conflict": 0
-      },
-      "优选": {
-       "s": "夜宵5",
-       "q": 31,
-       "sh": 2.15,
-       "e": 3.87,
-       "grain": "日型+天气",
-       "days": 5,
-       "h": 9,
-       "calc": 9,
-       "fallback": false,
-       "hist": null,
-       "allDay": 49,
-       "conflict": 0
-      },
-      "蜂跑": {
-       "s": "夜宵5",
-       "q": 1,
-       "sh": 0.01,
-       "e": 2.0,
-       "grain": "日型+天气",
-       "days": 5,
-       "h": 1,
-       "calc": 1,
-       "fallback": false,
-       "hist": null,
-       "allDay": 116,
-       "conflict": 0
-      },
-      "优远": {
-       "s": "夜宵5",
-       "q": 0,
-       "sh": 0.0,
-       "e": null,
-       "grain": "全量60天",
-       "days": 5,
-       "h": 0,
-       "calc": 0,
-       "fallback": false,
-       "hist": null,
-       "allDay": 93,
-       "conflict": 0
-      },
-      "普通众包": {
-       "s": "夜宵5",
-       "q": 11,
-       "sh": 0.93,
-       "e": 3.76,
-       "grain": "日型+天气",
-       "days": 5,
-       "h": 12,
-       "calc": 12,
-       "fallback": false,
-       "hist": null,
-       "allDay": 75,
-       "conflict": 0,
-       "src": "相似日时段活跃骑手加权"
-      }
-     },
-     "lineAct": null
-    }
-   ],
-   "peak": {
-    "slot": "晚高峰",
-    "head": 689,
-    "push": 5626
-   },
-   "ridersOnDuty": 778,
-   "conflict": {
-    "lines": 3,
-    "fallback": 3
-   },
-   "actual": {
-    "push": null,
-    "pushFull": null,
-    "headcount": null,
-    "peakHead": null,
-    "devPush": null,
-    "devHead": null
-   },
-   "uplift": 1.0,
-   "weatherSrc": "无雨 降水0.0mm",
-   "wxText": "无雨",
-   "frozen": true,
-   "frozenOn": "2026-12-27"
-  },
-  {
    "date": "2026-12-29",
    "mmdd": "12/29",
    "wd": "周二",
@@ -10802,7 +9809,9 @@
    },
    "uplift": 1.0,
    "weatherSrc": "无雨 降水0.0mm",
-   "wxText": "无雨"
+   "wxText": "无雨",
+   "frozen": true,
+   "frozenOn": "2026-12-28"
   },
   {
    "date": "2026-12-30",
@@ -14769,7 +13778,7 @@
     "devHead": null
    },
    "uplift": 1.0,
-   "weatherSrc": "小雨 降水1.2mm",
+   "weatherSrc": "小雨 降水2.4mm",
    "wxText": "小雨"
   },
   {
@@ -15761,8 +14770,989 @@
     "devHead": null
    },
    "uplift": 1.0,
-   "weatherSrc": "小雨 降水0.6mm",
+   "weatherSrc": "小雨 降水1.5mm",
    "wxText": "小雨"
+  },
+  {
+   "date": "2027-01-04",
+   "mmdd": "01/04",
+   "wd": "周一",
+   "type": "工作日",
+   "bucket": "上班",
+   "L": 0,
+   "pos": 0,
+   "tail": 0,
+   "wx": "无雨",
+   "kind": "future",
+   "base": {
+    "text": "11/02(33%) + 11/16(33%) + 11/23(33%)",
+    "dates": [
+     "2026-11-02",
+     "2026-11-16",
+     "2026-11-23"
+    ],
+    "weights": [
+     0.3333,
+     0.3333,
+     0.3333
+    ],
+    "wmax": 0.3333
+   },
+   "push": 24483,
+   "rawPush": 22917,
+   "corr": 1.0683,
+   "lines": {
+    "普通众包": {
+     "push": 0,
+     "full": 0,
+     "ratio": 0.0,
+     "plan": 15.93,
+     "eff": 0,
+     "act": null,
+     "rider": null,
+     "src": "历史相似天活跃骑手加权"
+    },
+    "专送": {
+     "push": 13956,
+     "ratio": 0.5700281828207328,
+     "full": 437,
+     "plan": 32,
+     "eff": 31.94,
+     "act": null,
+     "rider": null
+    },
+    "优选": {
+     "push": 1595,
+     "ratio": 0.06514724502716171,
+     "full": 54,
+     "plan": 30,
+     "eff": 29.54,
+     "act": null,
+     "rider": null
+    },
+    "蜂跑": {
+     "push": 6380,
+     "ratio": 0.26058898010864684,
+     "full": 128,
+     "plan": 50,
+     "eff": 49.84,
+     "act": null,
+     "rider": null
+    },
+    "优远": {
+     "push": 2552,
+     "ratio": 0.10423559204345872,
+     "full": 103,
+     "plan": 25,
+     "eff": 24.78,
+     "act": null,
+     "rider": null
+    }
+   },
+   "headcount": 722,
+   "slots": [
+    {
+     "slot": "早餐1",
+     "slotPush": 277,
+     "head": 65,
+     "actQ": null,
+     "actHead": null,
+     "lines": {
+      "专送": {
+       "s": "早餐1",
+       "q": 251,
+       "sh": 1.8,
+       "e": 4.89,
+       "grain": "日型+天气",
+       "days": 5,
+       "h": 52,
+       "calc": 52,
+       "fallback": false,
+       "hist": null,
+       "allDay": 437,
+       "conflict": 0
+      },
+      "优选": {
+       "s": "早餐1",
+       "q": 18,
+       "sh": 1.14,
+       "e": 3.05,
+       "grain": "日型+天气",
+       "days": 5,
+       "h": 6,
+       "calc": 6,
+       "fallback": false,
+       "hist": null,
+       "allDay": 54,
+       "conflict": 0
+      },
+      "蜂跑": {
+       "s": "早餐1",
+       "q": 6,
+       "sh": 0.09,
+       "e": 1.38,
+       "grain": "日型+天气",
+       "days": 5,
+       "h": 5,
+       "calc": 5,
+       "fallback": false,
+       "hist": null,
+       "allDay": 128,
+       "conflict": 0
+      },
+      "优远": {
+       "s": "早餐1",
+       "q": 2,
+       "sh": 0.1,
+       "e": 1.0,
+       "grain": "日型+天气",
+       "days": 5,
+       "h": 2,
+       "calc": 2,
+       "fallback": false,
+       "hist": null,
+       "allDay": 103,
+       "conflict": 0
+      },
+      "普通众包": {
+       "s": "早餐1",
+       "q": 0,
+       "sh": 1.69,
+       "e": 4.44,
+       "grain": "日型+天气",
+       "days": 5,
+       "h": 0,
+       "calc": 0,
+       "fallback": false,
+       "hist": null,
+       "allDay": 0,
+       "conflict": 0
+      }
+     },
+     "lineAct": null
+    },
+    {
+     "slot": "早餐2",
+     "slotPush": 1652,
+     "head": 253,
+     "actQ": null,
+     "actHead": null,
+     "lines": {
+      "专送": {
+       "s": "早餐2",
+       "q": 935,
+       "sh": 6.7,
+       "e": 6.13,
+       "grain": "日型+天气",
+       "days": 5,
+       "h": 153,
+       "calc": 153,
+       "fallback": false,
+       "hist": null,
+       "allDay": 437,
+       "conflict": 0
+      },
+      "优选": {
+       "s": "早餐2",
+       "q": 52,
+       "sh": 3.28,
+       "e": 4.09,
+       "grain": "日型+天气",
+       "days": 5,
+       "h": 13,
+       "calc": 13,
+       "fallback": false,
+       "hist": null,
+       "allDay": 54,
+       "conflict": 0
+      },
+      "蜂跑": {
+       "s": "早餐2",
+       "q": 565,
+       "sh": 8.85,
+       "e": 9.85,
+       "grain": "日型+天气",
+       "days": 5,
+       "h": 58,
+       "calc": 58,
+       "fallback": false,
+       "hist": null,
+       "allDay": 128,
+       "conflict": 0
+      },
+      "优远": {
+       "s": "早餐2",
+       "q": 100,
+       "sh": 3.91,
+       "e": 3.51,
+       "grain": "日型+天气",
+       "days": 5,
+       "h": 29,
+       "calc": 29,
+       "fallback": false,
+       "hist": null,
+       "allDay": 103,
+       "conflict": 0
+      },
+      "普通众包": {
+       "s": "早餐2",
+       "q": 0,
+       "sh": 5.36,
+       "e": 3.9,
+       "grain": "日型+天气",
+       "days": 5,
+       "h": 0,
+       "calc": 0,
+       "fallback": false,
+       "hist": null,
+       "allDay": 0,
+       "conflict": 0
+      }
+     },
+     "lineAct": null
+    },
+    {
+     "slot": "午高峰",
+     "slotPush": 6579,
+     "head": 569,
+     "actQ": null,
+     "actHead": null,
+     "lines": {
+      "专送": {
+       "s": "午高峰",
+       "q": 3271,
+       "sh": 23.44,
+       "e": 10.37,
+       "grain": "日型+天气",
+       "days": 5,
+       "h": 316,
+       "calc": 316,
+       "fallback": false,
+       "hist": null,
+       "allDay": 437,
+       "conflict": 0
+      },
+      "优选": {
+       "s": "午高峰",
+       "q": 414,
+       "sh": 25.96,
+       "e": 9.89,
+       "grain": "日型+天气",
+       "days": 5,
+       "h": 42,
+       "calc": 42,
+       "fallback": false,
+       "hist": null,
+       "allDay": 54,
+       "conflict": 0
+      },
+      "蜂跑": {
+       "s": "午高峰",
+       "q": 2024,
+       "sh": 31.73,
+       "e": 17.9,
+       "grain": "日型+天气",
+       "days": 5,
+       "h": 114,
+       "calc": 114,
+       "fallback": false,
+       "hist": null,
+       "allDay": 128,
+       "conflict": 0
+      },
+      "优远": {
+       "s": "午高峰",
+       "q": 870,
+       "sh": 34.09,
+       "e": 8.97,
+       "grain": "日型+天气",
+       "days": 5,
+       "h": 97,
+       "calc": 97,
+       "fallback": false,
+       "hist": null,
+       "allDay": 103,
+       "conflict": 0
+      },
+      "普通众包": {
+       "s": "午高峰",
+       "q": 0,
+       "sh": 18.85,
+       "e": 6.32,
+       "grain": "日型+天气",
+       "days": 5,
+       "h": 0,
+       "calc": 0,
+       "fallback": false,
+       "hist": null,
+       "allDay": 0,
+       "conflict": 0
+      }
+     },
+     "lineAct": null
+    },
+    {
+     "slot": "下午茶1",
+     "slotPush": 2651,
+     "head": 448,
+     "actQ": null,
+     "actHead": null,
+     "lines": {
+      "专送": {
+       "s": "下午茶1",
+       "q": 1310,
+       "sh": 9.39,
+       "e": 5.46,
+       "grain": "日型+天气",
+       "days": 5,
+       "h": 240,
+       "calc": 240,
+       "fallback": false,
+       "hist": null,
+       "allDay": 437,
+       "conflict": 0
+      },
+      "优选": {
+       "s": "下午茶1",
+       "q": 185,
+       "sh": 11.62,
+       "e": 5.39,
+       "grain": "日型+天气",
+       "days": 5,
+       "h": 35,
+       "calc": 35,
+       "fallback": false,
+       "hist": null,
+       "allDay": 54,
+       "conflict": 0
+      },
+      "蜂跑": {
+       "s": "下午茶1",
+       "q": 819,
+       "sh": 12.83,
+       "e": 9.05,
+       "grain": "日型+天气",
+       "days": 5,
+       "h": 91,
+       "calc": 91,
+       "fallback": false,
+       "hist": null,
+       "allDay": 128,
+       "conflict": 0
+      },
+      "优远": {
+       "s": "下午茶1",
+       "q": 337,
+       "sh": 13.2,
+       "e": 4.11,
+       "grain": "日型+天气",
+       "days": 5,
+       "h": 82,
+       "calc": 82,
+       "fallback": false,
+       "hist": null,
+       "allDay": 103,
+       "conflict": 0
+      },
+      "普通众包": {
+       "s": "下午茶1",
+       "q": 0,
+       "sh": 7.45,
+       "e": 3.55,
+       "grain": "日型+天气",
+       "days": 5,
+       "h": 0,
+       "calc": 0,
+       "fallback": false,
+       "hist": null,
+       "allDay": 0,
+       "conflict": 0
+      }
+     },
+     "lineAct": null
+    },
+    {
+     "slot": "下午茶2",
+     "slotPush": 3011,
+     "head": 485,
+     "actQ": null,
+     "actHead": null,
+     "lines": {
+      "专送": {
+       "s": "下午茶2",
+       "q": 1523,
+       "sh": 10.91,
+       "e": 5.55,
+       "grain": "日型+天气",
+       "days": 5,
+       "h": 275,
+       "calc": 275,
+       "fallback": false,
+       "hist": null,
+       "allDay": 437,
+       "conflict": 0
+      },
+      "优选": {
+       "s": "下午茶2",
+       "q": 163,
+       "sh": 10.23,
+       "e": 5.34,
+       "grain": "日型+天气",
+       "days": 5,
+       "h": 31,
+       "calc": 31,
+       "fallback": false,
+       "hist": null,
+       "allDay": 54,
+       "conflict": 0
+      },
+      "蜂跑": {
+       "s": "下午茶2",
+       "q": 959,
+       "sh": 15.03,
+       "e": 9.25,
+       "grain": "日型+天气",
+       "days": 5,
+       "h": 104,
+       "calc": 104,
+       "fallback": false,
+       "hist": null,
+       "allDay": 128,
+       "conflict": 0
+      },
+      "优远": {
+       "s": "下午茶2",
+       "q": 366,
+       "sh": 14.32,
+       "e": 4.94,
+       "grain": "日型+天气",
+       "days": 5,
+       "h": 75,
+       "calc": 75,
+       "fallback": false,
+       "hist": null,
+       "allDay": 103,
+       "conflict": 0
+      },
+      "普通众包": {
+       "s": "下午茶2",
+       "q": 0,
+       "sh": 8.85,
+       "e": 3.65,
+       "grain": "日型+天气",
+       "days": 5,
+       "h": 0,
+       "calc": 0,
+       "fallback": false,
+       "hist": null,
+       "allDay": 0,
+       "conflict": 0
+      }
+     },
+     "lineAct": null
+    },
+    {
+     "slot": "晚高峰",
+     "slotPush": 5571,
+     "head": 592,
+     "actQ": null,
+     "actHead": null,
+     "lines": {
+      "专送": {
+       "s": "晚高峰",
+       "q": 3104,
+       "sh": 22.24,
+       "e": 9.07,
+       "grain": "日型+天气",
+       "days": 5,
+       "h": 343,
+       "calc": 343,
+       "fallback": false,
+       "hist": null,
+       "allDay": 437,
+       "conflict": 0
+      },
+      "优选": {
+       "s": "晚高峰",
+       "q": 344,
+       "sh": 21.59,
+       "e": 7.83,
+       "grain": "日型+天气",
+       "days": 5,
+       "h": 44,
+       "calc": 44,
+       "fallback": false,
+       "hist": null,
+       "allDay": 54,
+       "conflict": 0
+      },
+      "蜂跑": {
+       "s": "晚高峰",
+       "q": 1465,
+       "sh": 22.97,
+       "e": 13.51,
+       "grain": "日型+天气",
+       "days": 5,
+       "h": 109,
+       "calc": 109,
+       "fallback": false,
+       "hist": null,
+       "allDay": 128,
+       "conflict": 0
+      },
+      "优远": {
+       "s": "晚高峰",
+       "q": 658,
+       "sh": 25.78,
+       "e": 6.9,
+       "grain": "日型+天气",
+       "days": 5,
+       "h": 96,
+       "calc": 96,
+       "fallback": false,
+       "hist": null,
+       "allDay": 103,
+       "conflict": 0
+      },
+      "普通众包": {
+       "s": "晚高峰",
+       "q": 0,
+       "sh": 19.35,
+       "e": 5.45,
+       "grain": "日型+天气",
+       "days": 5,
+       "h": 0,
+       "calc": 0,
+       "fallback": false,
+       "hist": null,
+       "allDay": 0,
+       "conflict": 0
+      }
+     },
+     "lineAct": null
+    },
+    {
+     "slot": "夜宵1",
+     "slotPush": 2482,
+     "head": 372,
+     "actQ": null,
+     "actHead": null,
+     "lines": {
+      "专送": {
+       "s": "夜宵1",
+       "q": 1678,
+       "sh": 12.03,
+       "e": 7.12,
+       "grain": "日型+天气",
+       "days": 5,
+       "h": 236,
+       "calc": 236,
+       "fallback": false,
+       "hist": null,
+       "allDay": 437,
+       "conflict": 0
+      },
+      "优选": {
+       "s": "夜宵1",
+       "q": 177,
+       "sh": 11.07,
+       "e": 6.02,
+       "grain": "日型+天气",
+       "days": 5,
+       "h": 30,
+       "calc": 30,
+       "fallback": false,
+       "hist": null,
+       "allDay": 54,
+       "conflict": 0
+      },
+      "蜂跑": {
+       "s": "夜宵1",
+       "q": 442,
+       "sh": 6.93,
+       "e": 7.83,
+       "grain": "日型+天气",
+       "days": 5,
+       "h": 57,
+       "calc": 57,
+       "fallback": false,
+       "hist": null,
+       "allDay": 128,
+       "conflict": 0
+      },
+      "优远": {
+       "s": "夜宵1",
+       "q": 185,
+       "sh": 7.24,
+       "e": 3.84,
+       "grain": "日型+天气",
+       "days": 5,
+       "h": 49,
+       "calc": 49,
+       "fallback": false,
+       "hist": null,
+       "allDay": 103,
+       "conflict": 0
+      },
+      "普通众包": {
+       "s": "夜宵1",
+       "q": 0,
+       "sh": 16.1,
+       "e": 5.74,
+       "grain": "日型+天气",
+       "days": 5,
+       "h": 0,
+       "calc": 0,
+       "fallback": false,
+       "hist": null,
+       "allDay": 0,
+       "conflict": 0
+      }
+     },
+     "lineAct": null
+    },
+    {
+     "slot": "夜宵2",
+     "slotPush": 1366,
+     "head": 197,
+     "actQ": null,
+     "actHead": null,
+     "lines": {
+      "专送": {
+       "s": "夜宵2",
+       "q": 1187,
+       "sh": 8.5,
+       "e": 7.2,
+       "grain": "日型+天气",
+       "days": 5,
+       "h": 165,
+       "calc": 165,
+       "fallback": false,
+       "hist": null,
+       "allDay": 437,
+       "conflict": 0
+      },
+      "优选": {
+       "s": "夜宵2",
+       "q": 79,
+       "sh": 4.94,
+       "e": 5.83,
+       "grain": "日型+天气",
+       "days": 5,
+       "h": 14,
+       "calc": 14,
+       "fallback": false,
+       "hist": null,
+       "allDay": 54,
+       "conflict": 0
+      },
+      "蜂跑": {
+       "s": "夜宵2",
+       "q": 81,
+       "sh": 1.27,
+       "e": 7.37,
+       "grain": "日型+天气",
+       "days": 5,
+       "h": 11,
+       "calc": 11,
+       "fallback": false,
+       "hist": null,
+       "allDay": 128,
+       "conflict": 0
+      },
+      "优远": {
+       "s": "夜宵2",
+       "q": 19,
+       "sh": 0.75,
+       "e": 2.73,
+       "grain": "日型+天气",
+       "days": 5,
+       "h": 7,
+       "calc": 7,
+       "fallback": false,
+       "hist": null,
+       "allDay": 103,
+       "conflict": 0
+      },
+      "普通众包": {
+       "s": "夜宵2",
+       "q": 0,
+       "sh": 12.81,
+       "e": 6.14,
+       "grain": "日型+天气",
+       "days": 5,
+       "h": 0,
+       "calc": 0,
+       "fallback": false,
+       "hist": null,
+       "allDay": 0,
+       "conflict": 0
+      }
+     },
+     "lineAct": null
+    },
+    {
+     "slot": "夜宵3",
+     "slotPush": 510,
+     "head": 93,
+     "actQ": null,
+     "actHead": null,
+     "lines": {
+      "专送": {
+       "s": "夜宵3",
+       "q": 410,
+       "sh": 2.94,
+       "e": 5.32,
+       "grain": "日型+天气",
+       "days": 5,
+       "h": 78,
+       "calc": 78,
+       "fallback": false,
+       "hist": null,
+       "allDay": 437,
+       "conflict": 0
+      },
+      "优选": {
+       "s": "夜宵3",
+       "q": 71,
+       "sh": 4.45,
+       "e": 7.14,
+       "grain": "日型+天气",
+       "days": 5,
+       "h": 10,
+       "calc": 10,
+       "fallback": false,
+       "hist": null,
+       "allDay": 54,
+       "conflict": 0
+      },
+      "蜂跑": {
+       "s": "夜宵3",
+       "q": 14,
+       "sh": 0.22,
+       "e": 8.4,
+       "grain": "日型+天气",
+       "days": 5,
+       "h": 2,
+       "calc": 2,
+       "fallback": false,
+       "hist": null,
+       "allDay": 128,
+       "conflict": 0
+      },
+      "优远": {
+       "s": "夜宵3",
+       "q": 15,
+       "sh": 0.58,
+       "e": 5.0,
+       "grain": "日型+天气",
+       "days": 5,
+       "h": 3,
+       "calc": 3,
+       "fallback": false,
+       "hist": null,
+       "allDay": 103,
+       "conflict": 0
+      },
+      "普通众包": {
+       "s": "夜宵3",
+       "q": 0,
+       "sh": 5.8,
+       "e": 4.97,
+       "grain": "日型+天气",
+       "days": 5,
+       "h": 0,
+       "calc": 0,
+       "fallback": false,
+       "hist": null,
+       "allDay": 0,
+       "conflict": 0
+      }
+     },
+     "lineAct": null
+    },
+    {
+     "slot": "夜宵4",
+     "slotPush": 238,
+     "head": 38,
+     "actQ": null,
+     "actHead": null,
+     "lines": {
+      "专送": {
+       "s": "夜宵4",
+       "q": 175,
+       "sh": 1.25,
+       "e": 7.29,
+       "grain": "日型+天气",
+       "days": 5,
+       "h": 25,
+       "calc": 25,
+       "fallback": false,
+       "hist": null,
+       "allDay": 437,
+       "conflict": 0
+      },
+      "优选": {
+       "s": "夜宵4",
+       "q": 57,
+       "sh": 3.56,
+       "e": 5.63,
+       "grain": "日型+天气",
+       "days": 5,
+       "h": 11,
+       "calc": 11,
+       "fallback": false,
+       "hist": null,
+       "allDay": 54,
+       "conflict": 0
+      },
+      "蜂跑": {
+       "s": "夜宵4",
+       "q": 5,
+       "sh": 0.08,
+       "e": 14.0,
+       "grain": "日型+天气",
+       "days": 5,
+       "h": 1,
+       "calc": 1,
+       "fallback": false,
+       "hist": null,
+       "allDay": 128,
+       "conflict": 0
+      },
+      "优远": {
+       "s": "夜宵4",
+       "q": 1,
+       "sh": 0.03,
+       "e": 1.0,
+       "grain": "日型+天气",
+       "days": 5,
+       "h": 1,
+       "calc": 1,
+       "fallback": false,
+       "hist": null,
+       "allDay": 103,
+       "conflict": 0
+      },
+      "普通众包": {
+       "s": "夜宵4",
+       "q": 0,
+       "sh": 2.81,
+       "e": 4.27,
+       "grain": "日型+天气",
+       "days": 5,
+       "h": 0,
+       "calc": 0,
+       "fallback": false,
+       "hist": null,
+       "allDay": 0,
+       "conflict": 0
+      }
+     },
+     "lineAct": null
+    },
+    {
+     "slot": "夜宵5",
+     "slotPush": 148,
+     "head": 34,
+     "actQ": null,
+     "actHead": null,
+     "lines": {
+      "专送": {
+       "s": "夜宵5",
+       "q": 113,
+       "sh": 0.81,
+       "e": 4.79,
+       "grain": "日型+天气",
+       "days": 5,
+       "h": 24,
+       "calc": 24,
+       "fallback": false,
+       "hist": null,
+       "allDay": 437,
+       "conflict": 0
+      },
+      "优选": {
+       "s": "夜宵5",
+       "q": 34,
+       "sh": 2.15,
+       "e": 3.87,
+       "grain": "日型+天气",
+       "days": 5,
+       "h": 9,
+       "calc": 9,
+       "fallback": false,
+       "hist": null,
+       "allDay": 54,
+       "conflict": 0
+      },
+      "蜂跑": {
+       "s": "夜宵5",
+       "q": 1,
+       "sh": 0.01,
+       "e": 2.0,
+       "grain": "日型+天气",
+       "days": 5,
+       "h": 1,
+       "calc": 1,
+       "fallback": false,
+       "hist": null,
+       "allDay": 128,
+       "conflict": 0
+      },
+      "优远": {
+       "s": "夜宵5",
+       "q": 0,
+       "sh": 0.0,
+       "e": null,
+       "grain": "全量60天",
+       "days": 5,
+       "h": 0,
+       "calc": 0,
+       "fallback": false,
+       "hist": null,
+       "allDay": 103,
+       "conflict": 0
+      },
+      "普通众包": {
+       "s": "夜宵5",
+       "q": 0,
+       "sh": 0.93,
+       "e": 3.76,
+       "grain": "日型+天气",
+       "days": 5,
+       "h": 0,
+       "calc": 0,
+       "fallback": false,
+       "hist": null,
+       "allDay": 0,
+       "conflict": 0
+      }
+     },
+     "lineAct": null
+    }
+   ],
+   "peak": {
+    "slot": "晚高峰",
+    "head": 592,
+    "push": 5571
+   },
+   "ridersOnDuty": 722,
+   "conflict": {
+    "lines": 0,
+    "fallback": 0
+   },
+   "actual": {
+    "push": null,
+    "pushFull": null,
+    "headcount": null,
+    "peakHead": null,
+    "devPush": null,
+    "devHead": null
+   },
+   "uplift": 1.0,
+   "weatherSrc": "无雨 降水0.0mm",
+   "wxText": "无雨"
   }
  ],
  "pool": [
@@ -17574,8 +17564,8 @@
    "dev": "-12.1%",
    "push7d": 114368,
    "head7d": 3142,
-   "futPush7d": 109445,
-   "futHead7d": 3425,
+   "futPush7d": 109188,
+   "futHead7d": 3417,
    "impliedEff": 31.95,
    "verdict": "需关注"
   },
@@ -17587,9 +17577,9 @@
    "dev": "-6.9%",
    "push7d": 8374,
    "head7d": 260,
-   "futPush7d": 10048,
-   "futHead7d": 339,
-   "impliedEff": 29.64,
+   "futPush7d": 10200,
+   "futHead7d": 344,
+   "impliedEff": 29.65,
    "verdict": "合理区间"
   },
   {
@@ -17600,9 +17590,9 @@
    "dev": "-9.7%",
    "push7d": 31503,
    "head7d": 569,
-   "futPush7d": 40192,
-   "futHead7d": 808,
-   "impliedEff": 49.74,
+   "futPush7d": 40798,
+   "futHead7d": 820,
+   "impliedEff": 49.75,
    "verdict": "合理区间"
   },
   {
@@ -17613,9 +17603,9 @@
    "dev": "-13.3%",
    "push7d": 8538,
    "head7d": 296,
-   "futPush7d": 16077,
-   "futHead7d": 647,
-   "impliedEff": 24.85,
+   "futPush7d": 16319,
+   "futHead7d": 657,
+   "impliedEff": 24.84,
    "verdict": "需关注"
   },
   {
@@ -17626,8 +17616,8 @@
    "dev": "+0.0%",
    "push7d": 25824,
    "head7d": 1621,
-   "futPush7d": 16248,
-   "futHead7d": 1020,
+   "futPush7d": 15053,
+   "futHead7d": 945,
    "impliedEff": 15.93,
    "verdict": "合理区间"
   }
@@ -17763,36 +17753,6 @@
   ]
  },
  "nightFallback": [
-  {
-   "dateLabel": "12/28 周一",
-   "wx": "无雨",
-   "slot": "夜宵1",
-   "slotPush": 1709,
-   "calc": 241,
-   "hist": 247,
-   "h": 247,
-   "uplift": 6
-  },
-  {
-   "dateLabel": "12/28 周一",
-   "wx": "无雨",
-   "slot": "夜宵2",
-   "slotPush": 1209,
-   "calc": 168,
-   "hist": 187,
-   "h": 187,
-   "uplift": 19
-  },
-  {
-   "dateLabel": "12/28 周一",
-   "wx": "无雨",
-   "slot": "夜宵3",
-   "slotPush": 417,
-   "calc": 79,
-   "hist": 94,
-   "h": 94,
-   "uplift": 15
-  },
   {
    "dateLabel": "12/29 周二",
    "wx": "无雨",
@@ -17972,36 +17932,39 @@
    "hist": 89,
    "h": 90,
    "uplift": 0
+  },
+  {
+   "dateLabel": "01/04 周一",
+   "wx": "无雨",
+   "slot": "夜宵1",
+   "slotPush": 1678,
+   "calc": 236,
+   "hist": null,
+   "h": 236,
+   "uplift": 0
+  },
+  {
+   "dateLabel": "01/04 周一",
+   "wx": "无雨",
+   "slot": "夜宵2",
+   "slotPush": 1187,
+   "calc": 165,
+   "hist": null,
+   "h": 165,
+   "uplift": 0
+  },
+  {
+   "dateLabel": "01/04 周一",
+   "wx": "无雨",
+   "slot": "夜宵3",
+   "slotPush": 410,
+   "calc": 78,
+   "hist": null,
+   "h": 78,
+   "uplift": 0
   }
  ],
  "shareCheck": [
-  {
-   "dateLabel": "12/28 周一",
-   "totalPush": 24935,
-   "lines": {
-    "专送": {
-     "target": 57.0,
-     "actual": 57.0
-    },
-    "优选": {
-     "target": 5.2,
-     "actual": 5.79
-    },
-    "蜂跑": {
-     "target": 20.9,
-     "actual": 23.16
-    },
-    "优远": {
-     "target": 8.4,
-     "actual": 9.26
-    },
-    "普通众包": {
-     "target": 8.5,
-     "actual": 4.79
-    }
-   },
-   "devPp": "—"
-  },
   {
    "dateLabel": "12/29 周二",
    "totalPush": 25908,
@@ -18011,19 +17974,19 @@
      "actual": 57.0
     },
     "优选": {
-     "target": 5.2,
+     "target": 5.3,
      "actual": 5.1
     },
     "蜂跑": {
-     "target": 20.9,
+     "target": 21.3,
      "actual": 20.4
     },
     "优远": {
-     "target": 8.4,
+     "target": 8.5,
      "actual": 8.16
     },
     "普通众包": {
-     "target": 8.5,
+     "target": 7.9,
      "actual": 9.34
     }
    },
@@ -18038,19 +18001,19 @@
      "actual": 57.0
     },
     "优选": {
-     "target": 5.2,
+     "target": 5.3,
      "actual": 5.04
     },
     "蜂跑": {
-     "target": 20.9,
+     "target": 21.3,
      "actual": 20.17
     },
     "优远": {
-     "target": 8.4,
+     "target": 8.5,
      "actual": 8.07
     },
     "普通众包": {
-     "target": 8.5,
+     "target": 7.9,
      "actual": 9.72
     }
    },
@@ -18065,19 +18028,19 @@
      "actual": 57.0
     },
     "优选": {
-     "target": 5.2,
+     "target": 5.3,
      "actual": 5.12
     },
     "蜂跑": {
-     "target": 20.9,
+     "target": 21.3,
      "actual": 20.48
     },
     "优远": {
-     "target": 8.4,
+     "target": 8.5,
      "actual": 8.19
     },
     "普通众包": {
-     "target": 8.5,
+     "target": 7.9,
      "actual": 9.21
     }
    },
@@ -18092,19 +18055,19 @@
      "actual": 57.0
     },
     "优选": {
-     "target": 5.2,
+     "target": 5.3,
      "actual": 5.08
     },
     "蜂跑": {
-     "target": 20.9,
+     "target": 21.3,
      "actual": 20.29
     },
     "优远": {
-     "target": 8.4,
+     "target": 8.5,
      "actual": 8.12
     },
     "普通众包": {
-     "target": 8.5,
+     "target": 7.9,
      "actual": 9.51
     }
    },
@@ -18119,19 +18082,19 @@
      "actual": 57.0
     },
     "优选": {
-     "target": 5.2,
+     "target": 5.3,
      "actual": 5.83
     },
     "蜂跑": {
-     "target": 20.9,
+     "target": 21.3,
      "actual": 23.3
     },
     "优远": {
-     "target": 8.4,
+     "target": 8.5,
      "actual": 9.32
     },
     "普通众包": {
-     "target": 8.5,
+     "target": 7.9,
      "actual": 4.55
     }
    },
@@ -18146,20 +18109,47 @@
      "actual": 57.0
     },
     "优选": {
-     "target": 5.2,
+     "target": 5.3,
      "actual": 4.69
     },
     "蜂跑": {
-     "target": 20.9,
+     "target": 21.3,
      "actual": 18.78
     },
     "优远": {
-     "target": 8.4,
+     "target": 8.5,
      "actual": 7.51
     },
     "普通众包": {
-     "target": 8.5,
+     "target": 7.9,
      "actual": 12.02
+    }
+   },
+   "devPp": "—"
+  },
+  {
+   "dateLabel": "01/04 周一",
+   "totalPush": 24483,
+   "lines": {
+    "专送": {
+     "target": 57.0,
+     "actual": 57.0
+    },
+    "优选": {
+     "target": 5.3,
+     "actual": 6.51
+    },
+    "蜂跑": {
+     "target": 21.3,
+     "actual": 26.06
+    },
+    "优远": {
+     "target": 8.5,
+     "actual": 10.42
+    },
+    "普通众包": {
+     "target": 7.9,
+     "actual": 0.0
     }
    },
    "devPp": "—"
@@ -18171,47 +18161,47 @@
    "planPct": 57.0,
    "actualPct": 60.6,
    "diff": "+3.6pp",
-   "pushGap": "+6863",
+   "pushGap": "+6862",
    "headGap": "—",
    "actPush7d": 114368,
    "action": "普众按历史活跃人数反推单量；专送保底57%；其余按5:20:8分摊"
   },
   {
    "line": "优选",
-   "planPct": 5.2,
+   "planPct": 5.3,
    "actualPct": 4.4,
-   "diff": "-0.8pp",
-   "pushGap": "-1496",
+   "diff": "-0.9pp",
+   "pushGap": "-1669",
    "headGap": "—",
    "actPush7d": 8374,
    "action": "普众按历史活跃人数反推单量；专送保底57%；其余按5:20:8分摊"
   },
   {
    "line": "蜂跑",
-   "planPct": 20.9,
+   "planPct": 21.3,
    "actualPct": 16.7,
-   "diff": "-4.2pp",
-   "pushGap": "-7977",
+   "diff": "-4.6pp",
+   "pushGap": "-8666",
    "headGap": "—",
    "actPush7d": 31503,
    "action": "普众按历史活跃人数反推单量；专送保底57%；其余按5:20:8分摊"
   },
   {
    "line": "优远",
-   "planPct": 8.4,
+   "planPct": 8.5,
    "actualPct": 4.5,
-   "diff": "-3.8pp",
-   "pushGap": "-7254",
+   "diff": "-4.0pp",
+   "pushGap": "-7530",
    "headGap": "—",
    "actPush7d": 8538,
    "action": "普众按历史活跃人数反推单量；专送保底57%；其余按5:20:8分摊"
   },
   {
    "line": "普通众包",
-   "planPct": 8.5,
+   "planPct": 7.9,
    "actualPct": 13.7,
-   "diff": "+5.2pp",
-   "pushGap": "+9864",
+   "diff": "+5.8pp",
+   "pushGap": "+11003",
    "headGap": "—",
    "actPush7d": 25824,
    "action": "普众按历史活跃人数反推单量；专送保底57%；其余按5:20:8分摊"
@@ -18230,7 +18220,7 @@
   },
   {
    "k": "单量占比（2026-11-19 定版）",
-   "v": "普众8.5%~8.5%（按历史活跃人数反推） / 专送≥57% / 剩余按 5:20:8 分摊给 优选·蜂跑·优远，尾差计入专送",
+   "v": "普众7.9%~7.9%（按历史活跃人数反推） / 专送≥57% / 剩余按 5:20:8 分摊给 优选·蜂跑·优远，尾差计入专送",
    "note": "普众是不可控运力：人数取相似日实际活跃骑手加权，单量 = 人数 × 普众实测人效15.93；专送保底 57%；100%−专送−普众 的余额按 优选5 : 蜂跑20 : 优远8 等比下调。逐日随人数滚动，故普众占比每天不同"
   },
   {
@@ -18256,7 +18246,7 @@
   {
    "k": "专送夜宵兜底",
    "v": "夜宵1/2/3 取 max(时段折算, 相似日历史在岗)",
-   "note": "本版 21 格中 12 格触发，合计上浮 +269 人次"
+   "note": "本版 21 格中 9 格触发，合计上浮 +229 人次"
   },
   {
    "k": "三级降级链",
@@ -18291,7 +18281,7 @@
  ],
  "texts": {
   "descs": [
-   "板块顺序：上半段=未来七天排班（今天 12/28 + 未来 6 天），下半段=近一周「预估 → 实际」复盘（最新数据日往前 7 天，灰底行，逐日 as-of 重算：只用该日之前的历史池预测该日）。偏差列绿≤5% / 橙≤10% / 红>10%。全天人数 = 线级单量 ÷ 规划人效，时段人数 = 时段单量 ÷ 时段健康人效，单量与人数同链条、逐格可验算。人数按「预估推单（已乘偏差修正系数 1.0683）」折算。整行高亮：橙色行 = T+1（12/29，当日 12:00 要下发排班的那一天）；蓝色行 = 今天（12/28）；复盘行「数据日」= 数据最新可用日（12/25）。本版基准池为 60 天滚动窗口（2026-10-27 ~ 2026-12-25），其中 CSV 实测 14 天、旧看板池补位 46 天。",
+   "板块顺序：上半段=未来七天排班（今天 12/29 + 未来 6 天），下半段=近一周「预估 → 实际」复盘（最新数据日往前 7 天，灰底行，逐日 as-of 重算：只用该日之前的历史池预测该日）。偏差列绿≤5% / 橙≤10% / 红>10%。全天人数 = 线级单量 ÷ 规划人效，时段人数 = 时段单量 ÷ 时段健康人效，单量与人数同链条、逐格可验算。人数按「预估推单（已乘偏差修正系数 1.0683）」折算。整行高亮：橙色行 = T+1（12/30，当日 12:00 要下发排班的那一天）；蓝色行 = 今天（12/29）；复盘行「数据日」= 数据最新可用日（12/25）。本版基准池为 60 天滚动窗口（2026-10-27 ~ 2026-12-25），其中 CSV 实测 14 天、旧看板池补位 46 天。",
    "时段单量 = 该线全天分配单量 × 该线该时段单量占比；时段在岗人数 = 时段单量 ÷ 该格时段健康人效（向上取整）。时段单量占比取相似基准日该线「时段推单 ÷ 该线全天推单」的加权分布；专送夜宵1/2/3 增加时段兜底——与相似日历史实际在岗取较大值（蓝色「兜底」标注）。普众各时段按同一链条折算，与全天口径（基数日活跃骑手数）并列呈现、互不覆盖。时段健康人效取近60天同「日型 × 天气 × 运力线 × 时段」实测均值；样本不足 3 天则依次降级「仅日型」→「全量60天」。「时段单量 ÷ 在岗人数」恰等于该格健康人效，逐格可验算。切到复盘日会多给出该时段实际推单、实际在岗与偏差；T+1 与当日整表按橙/蓝底色提示；各线「在岗(人)」与时段在岗合计为排班人数，统一橙色底。",
    "上表为时段在岗人数（专送夜宵1/2/3 已含相似日历史在岗兜底），下表为时段预估推单。颜色越深数值越高，右侧标注七天均值。",
    "校验一：各线「分配单量 ÷ 当日总推单」是否等于当日规划占比。新口径下普众占比由历史活跃人数反推、逐日不同，故每日目标列按当日实际分配占比显示；专送恒 ≥57%，其余三线按 5:20:8 分摊，四舍五入尾差统一计入专送。",
@@ -18300,11 +18290,11 @@
    "复盘期宽表实测窗口 10/18~10/24，五线全量口径（逐日合计与复盘推单合计一致）。三类标签独立计数、允许重叠（一单可同时是拼团且4km以上）。用于校验排班结构是否与该线实际可派单池一致（本版无法重算 60 天池类型拆分，改用 7 天实测并标注口径）。",
    "结构提示：专送 拼团 4.8% / 4km以上 5.7%；优选 拼团 0.0% / 4km以上 8.0%；蜂跑 拼团 41.4% / 4km以上 0.0%；优远 拼团 0.0% / 4km以上 95.0%；普通众包 拼团 7.9% / 4km以上 18.0%；（复盘期实测窗口 10/18~10/24，五线全量口径）",
    "校验一：各线「分配单量 ÷ 当日总推单」是否等于当日规划占比。新口径下普众占比由历史活跃人数反推、逐日不同，故每日目标列按当日实际分配占比显示；专送恒 ≥57%，其余三线按 5:20:8 分摊，四舍五入尾差统一计入专送。",
-   "校验三：规划占比 vs 近一周实际占比 —— 差异属口径决策，不是计算遗漏。本版不按实际占比回灌：专送规划 57.0%，近一周实际 60.6%，普众规划 8.5%，近一周实际 13.7%。",
-   "结论：本版把专送单量占比锁在 57% 下限（近一周实际 60.6%），其余可控运力吃余额；普众不规划单量占比，人数按历史相似日活跃骑手加权给出，单量 = 人数 × 实测人效 15.93 单/人日。蜂跑近一周实际 16.7%，规划 20.9%，优远实际 4.5%，规划 8.4%，需盯住这两条线能否吃下规划份额。",
-   "校验二：普众人数为外生给定（相似基数日活跃骑手加权）。未来七天普众排班 1020 人次，按其近7天实测人效 15.93 单/人日可完成约 16,249 单，即本版分配的 16,248 单。普众本质是平台众包池——有多少人愿意接单就干多少活，人数是外生变量、单量是结果。",
-   "专送夜宵时段兜底明细：专送夜宵1/2/3 下发人数 = max(时段折算 calc，相似日历史实际在岗 hist 上取整)；本版未来七天 21 格中 12 格触发、合计上浮 +269 人次。",
-   "未来七天合计 预估推单 192,010 单 ｜ 全天规划排班合计 6239 人次（日均 891 人）｜ 偏差修正系数 1.0683 ｜ 复盘期 MAPE 4.1%。",
+   "校验三：规划占比 vs 近一周实际占比 —— 差异属口径决策，不是计算遗漏。本版不按实际占比回灌：专送规划 57.0%，近一周实际 60.6%，普众规划 7.9%，近一周实际 13.7%。",
+   "结论：本版把专送单量占比锁在 57% 下限（近一周实际 60.6%），其余可控运力吃余额；普众不规划单量占比，人数按历史相似日活跃骑手加权给出，单量 = 人数 × 实测人效 15.93 单/人日。蜂跑近一周实际 16.7%，规划 21.3%，优远实际 4.5%，规划 8.5%，需盯住这两条线能否吃下规划份额。",
+   "校验二：普众人数为外生给定（相似基数日活跃骑手加权）。未来七天普众排班 945 人次，按其近7天实测人效 15.93 单/人日可完成约 15,054 单，即本版分配的 15,053 单。普众本质是平台众包池——有多少人愿意接单就干多少活，人数是外生变量、单量是结果。",
+   "专送夜宵时段兜底明细：专送夜宵1/2/3 下发人数 = max(时段折算 calc，相似日历史实际在岗 hist 上取整)；本版未来七天 21 格中 9 格触发、合计上浮 +229 人次。",
+   "未来七天合计 预估推单 191,558 单 ｜ 全天规划排班合计 6183 人次（日均 883 人）｜ 偏差修正系数 1.0683 ｜ 复盘期 MAPE 4.1%。",
    "近一周复盘：预估 183,900 单 → 实际 188,607 单（偏差 +2.6%）；全天规划 841 人次/天 → 实际活跃骑手 841 人次/天。"
   ]
  },
@@ -18314,16 +18304,6 @@
   "source": "彩云天气（历史用运单宽表实测标签 + 未来逐日预报）",
   "calibration": "实测 30 天：CSV 恶天组降水 0.6~17.7mm、无雨组 0~3.0mm，区间重叠，气象阈值无法区分运营恶天标签，故历史沿用 CSV。",
   "days": {
-   "2026-12-28": {
-    "date": "2026-12-28",
-    "bad": false,
-    "reason": "无雨 降水0.0mm",
-    "precip": 0.0,
-    "wmo": 45,
-    "source": "彩云天气",
-    "tmax": 20.0,
-    "tmin": 7.29
-   },
    "2026-12-29": {
     "date": "2026-12-29",
     "bad": false,
@@ -18331,8 +18311,8 @@
     "precip": 0.0,
     "wmo": 45,
     "source": "彩云天气",
-    "tmax": 21.67,
-    "tmin": 9.33
+    "tmax": 21.78,
+    "tmin": 10.0
    },
    "2026-12-30": {
     "date": "2026-12-30",
@@ -18341,25 +18321,25 @@
     "precip": 0.0,
     "wmo": 45,
     "source": "彩云天气",
-    "tmax": 23.56,
-    "tmin": 10.15
+    "tmax": 23.89,
+    "tmin": 9.93
    },
    "2026-12-31": {
     "date": "2026-12-31",
     "bad": false,
     "reason": "无雨 降水0.0mm",
     "precip": 0.0,
-    "wmo": 2,
-    "source": "open-meteo",
-    "tmax": null,
-    "tmin": null
+    "wmo": 3,
+    "source": "彩云天气",
+    "tmax": 22.72,
+    "tmin": 10.99
    },
    "2027-01-01": {
     "date": "2027-01-01",
     "bad": false,
     "reason": "无雨 降水0.0mm",
     "precip": 0.0,
-    "wmo": 2,
+    "wmo": 3,
     "source": "open-meteo",
     "tmax": null,
     "tmin": null
@@ -18367,8 +18347,8 @@
    "2027-01-02": {
     "date": "2027-01-02",
     "bad": false,
-    "reason": "小雨 降水1.2mm",
-    "precip": 1.2,
+    "reason": "小雨 降水2.4mm",
+    "precip": 2.4,
     "wmo": 51,
     "source": "open-meteo",
     "tmax": null,
@@ -18377,9 +18357,19 @@
    "2027-01-03": {
     "date": "2027-01-03",
     "bad": false,
-    "reason": "小雨 降水0.6mm",
-    "precip": 0.6,
+    "reason": "小雨 降水1.5mm",
+    "precip": 1.5,
     "wmo": 51,
+    "source": "open-meteo",
+    "tmax": null,
+    "tmin": null
+   },
+   "2027-01-04": {
+    "date": "2027-01-04",
+    "bad": false,
+    "reason": "无雨 降水0.0mm",
+    "precip": 0.0,
+    "wmo": 45,
     "source": "open-meteo",
     "tmax": null,
     "tmin": null
